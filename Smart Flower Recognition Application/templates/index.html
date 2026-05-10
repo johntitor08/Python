@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Çiçek Tahmini Uygulaması</title>
+    <script>
+      function fillExampleSetosa() {
+        document.querySelector('input[name="sepal_length"]').value = "5.1";
+        document.querySelector('input[name="sepal_width"]').value = "3.5";
+        document.querySelector('input[name="petal_length"]').value = "1.4";
+        document.querySelector('input[name="petal_width"]').value = "0.2";
+      }
+      function fillExampleVersicolor() {
+        document.querySelector('input[name="sepal_length"]').value = "6.0";
+        document.querySelector('input[name="sepal_width"]').value = "2.9";
+        document.querySelector('input[name="petal_length"]').value = "4.5";
+        document.querySelector('input[name="petal_width"]').value = "1.5";
+      }
+      function fillExampleVirginica() {
+        document.querySelector('input[name="sepal_length"]').value = "6.5";
+        document.querySelector('input[name="sepal_width"]').value = "3.0";
+        document.querySelector('input[name="petal_length"]').value = "5.2";
+        document.querySelector('input[name="petal_width"]').value = "2.0";
+      }
+    </script>
+  </head>
+  <body>
+    <h1>🌸 Çiçek Tahmini Uygulaması</h1>
+    <form action="/predict" method="post">
+      <label>Sepal Length:</label
+      ><input type="text" name="sepal_length" /><br />
+      <label>Sepal Width:</label><input type="text" name="sepal_width" /><br />
+      <label>Petal Length:</label
+      ><input type="text" name="petal_length" /><br />
+      <label>Petal Width:</label><input type="text" name="petal_width" /><br />
+      <input type="submit" value="Tahmin Et" />
+    </form>
+
+    <br />
+    <button onclick="fillExampleSetosa()">🌸 Setosa Örneği</button>
+    <button onclick="fillExampleVersicolor()">🌿 Versicolor Örneği</button>
+    <button onclick="fillExampleVirginica()">🌺 Virginica Örneği</button>
+
+    <br /><br />
+    <img src="/static/iris_pairplot.png" width="500" />
+  </body>
+</html>
